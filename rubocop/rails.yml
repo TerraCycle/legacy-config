@@ -1,0 +1,31 @@
+inherit_mode:
+  merge:
+    - Exclude
+
+AllCops:
+  Exclude:
+    - 'bin/**/*'
+    - 'db/schema.rb'
+    - 'db/structure.sql'
+    - 'node_modules/**/*'
+    - 'public/**/*'
+    - 'tmp/**/*'
+    - 'vendor/**/*'
+
+Layout:
+  Enabled: false
+
+Style:
+  Enabled: false
+
+Metrics/BlockLength:
+  Exclude:
+    - 'app/admin/**/*'
+    - 'config/**/*'
+    - 'db/**/*'
+    - 'features/**/*'
+    - 'lib/tasks/**/*'
+
+Rails/SkipsModelValidations:
+  Exclude:
+    - 'db/migrate/**/*'
