@@ -1,0 +1,51 @@
+{
+  "name": "@terracycle/lint-config",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared ESLint, Stylelint and Prettier configuration for TerraCycle projects",
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/TerraCycleUS/legacy-config.git"
+  },
+  "files": [
+    "eslint",
+    "stylelint",
+    "prettier"
+  ],
+  "exports": {
+    "./eslint": "./eslint/index.js",
+    "./stylelint": "./stylelint/index.js",
+    "./prettier": "./prettier/index.json"
+  },
+  "prettier": "./prettier/index.json",
+  "dependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.6.0",
+    "stylelint-config-recommended-scss": "^17.0.1",
+    "stylelint-prettier": "^5.0.3"
+  },
+  "peerDependencies": {
+    "eslint": "^9.24.0",
+    "prettier": "^3.0.0",
+    "stylelint": "^17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "stylelint": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "prettier": "^3.8.3",
+    "stylelint": "^17.12.0"
+  }
+}
